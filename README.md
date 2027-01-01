@@ -104,4 +104,4 @@ Sí, activando `strict: "true"` para bloquear despliegues con puntuación menor 
 
 Distribuido bajo la Licencia MIT. Consulte [LICENSE](LICENSE).
 
-© 2026 TAVARDT.
+© 2027 TAVARDT.
